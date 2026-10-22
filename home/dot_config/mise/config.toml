@@ -8,7 +8,16 @@ always_keep_install = false  # deleted on failure by default
 idiomatic_version_file_enable_tools = ["node"]
 
 [tools]
+codex = "latest"
+fnox = "latest"
 go = "latest"
+gh = "latest"
 node = "latest"
+pi = "latest"
 rust = "latest"
 uv = "latest"
+
+"aqua:brumhard/krewfile" = "latest"
+"github:perfectra1n/fjo" = "latest"
+"github:re-verse/rcp" = "latest"
+
